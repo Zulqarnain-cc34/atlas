@@ -1,15 +1,12 @@
 EDITOR ?= vi
 
-.PHONY: new index check recent
+.PHONY: new index check
 
 new:
-	@f=$$(python3 scripts/new.py $(t) $(n)) && $(EDITOR) "$$f" && python3 scripts/index.py
+	@f=$$(python3 scripts/new.py $(k) $(n)) && $(EDITOR) "$$f" && python3 scripts/index.py
 
 index:
 	@python3 scripts/index.py
 
 check:
 	@python3 scripts/index.py --check
-
-recent:
-	@python3 scripts/index.py --recent

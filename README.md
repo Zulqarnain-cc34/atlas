@@ -9,23 +9,21 @@ resolving, because in ten years most of them will have.
 
 <!-- index starts -->
 
-## Courses
+## 2026
 
-- [Python from Beginner to Advanced](courses/python-course.md)
-
-## Entries
-
-_0 entries and counting._
+- [Python from Beginner to Advanced](courses/python-course.md) — course
 
 <!-- index ends -->
 
 ## Adding one
 
 ```
-make new t=git n="rebase onto after a squash merge"
+make new k=project n="Atlas"
 ```
 
-That creates `git/rebase-onto-after-a-squash-merge.md` from
-`templates/til.md`, opens it in `$EDITOR`, and rewrites the index above when
-you close it. `make recent` lists entries newest first, and `make check`
-fails if the index has drifted from the files.
+That creates `projects/atlas.md` from `templates/milestone.md` with this
+month's date already in it, opens it in `$EDITOR`, and rewrites the timeline
+above when you close it. Kinds are `project`, `course` and `note`.
+
+`make check` fails if the timeline has drifted from the files. Nothing runs
+it but you: there is no CI here, on purpose.

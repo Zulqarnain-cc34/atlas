@@ -6,7 +6,7 @@ once I have actually understood the thing it covers.
 - **Read it:** https://zulqarnain-cc34.github.io/python-course/
 - **Source:** https://github.com/Zulqarnain-cc34/python-course
 - **Progress:** 14 of 33 lessons, stage 2 of 3 open
-- **Started:** December 2026
+- **When:** 2026-12
 
 33 lessons in three stages. It starts at `print("Hello, world!")` and ends
 with publishing a package other people can install. Nothing to install to
