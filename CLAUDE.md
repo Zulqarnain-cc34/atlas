@@ -35,7 +35,7 @@ images/       committed screenshots, referenced by relative path
 ```
 
 - **Those three folders are the only content.** Anything else at the root
-  (`scripts/`, `templates/`, `docs/`, `images/`) contributes nothing to the
+  (`scripts/`, `templates/`, `images/`) contributes nothing to the
   timeline. `notes/` and `images/` get created when something needs them.
 - **One file per thing**, named after the thing, not after the day. No date
   folders, no nesting, no topic folders. The generator refuses a file nested
