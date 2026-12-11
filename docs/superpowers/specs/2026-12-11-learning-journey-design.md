@@ -53,7 +53,7 @@ named under "Elsewhere" below.
    link in it dead.
 4. **Zero-maintenance durability.** Readable and correct in 10 to 20 years
    with nobody touching it.
-5. **Personal and detailed.** Written for the owner, in his voice, at
+5. **Personal and detailed.** Written for the owner, in their voice, at
    whatever length the thing deserves.
 
 ## What is in scope

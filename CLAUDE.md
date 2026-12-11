@@ -94,8 +94,8 @@ sentence, and a short true entry beats an invented reason.
   entry rather than implying it was.
 - Quote real output and real error messages, copied, not remembered.
 - **Never invent a motivation or a feeling on the owner's behalf.** The "why"
-  is his to write. Leave the space empty rather than filling it, and never
-  leave a placeholder asking him to fill it in.
+  is theirs to write. Leave the space empty rather than filling it, and
+  never leave a placeholder asking them to fill it in.
 - No em dashes in prose.
 
 ## Git
