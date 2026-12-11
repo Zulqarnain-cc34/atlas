@@ -9,6 +9,12 @@ wrong at the time, and a pull request fixing it is welcome.
 
 <!-- index starts -->
 
+## Courses
+
+- [Python from Beginner to Advanced](courses/python-course.md)
+
+## Entries
+
 _0 entries and counting._
 
 <!-- index ends -->

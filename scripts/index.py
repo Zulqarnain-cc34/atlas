@@ -21,7 +21,8 @@ ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 START = "<!-- index starts -->"
 END = "<!-- index ends -->"
-NOT_TOPICS = {"scripts", "templates", "log"}
+NOT_TOPICS = {"scripts", "templates", "log", "courses"}
+COURSES = ROOT / "courses"
 
 
 def topics():
@@ -40,17 +41,30 @@ def title_of(path):
     sys.exit(f"{path.relative_to(ROOT)} has no `# ` heading, so it has no title")
 
 
+def courses():
+    """Courses are listed on their own. One is a thing worked through, not a fact."""
+    return sorted(COURSES.glob("*.md")) if COURSES.is_dir() else []
+
+
 def build():
     lines = []
+    if found := courses():
+        lines += ["## Courses", ""]
+        lines += [f"- [{title_of(p)}]({p.relative_to(ROOT)})" for p in found]
+        lines.append("")
+
     count = 0
+    by_topic = []
     for topic, files in topics():
-        lines += [f"### {topic}", ""]
+        by_topic += [f"### {topic}", ""]
         for path in files:
             count += 1
-            lines.append(f"- [{title_of(path)}]({path.relative_to(ROOT)})")
-        lines.append("")
+            by_topic.append(f"- [{title_of(path)}]({path.relative_to(ROOT)})")
+        by_topic.append("")
+
     plural = "entry" if count == 1 else "entries"
-    return "\n".join([f"_{count} {plural} and counting._", ""] + lines).rstrip() + "\n"
+    lines += ["## Entries", "", f"_{count} {plural} and counting._", ""] + by_topic
+    return "\n".join(lines).rstrip() + "\n"
 
 
 def splice(body):
