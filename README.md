@@ -1,12 +1,7 @@
 # atlas
 
-A map of what I have built and worked through. One file per thing: what it
-was, when, and whatever I had to say about it. Some carry the whole story and
-some are a line, which is a finished state and not a gap.
-
-This is for me, later. It is not a portfolio and it is not a tutorial. The
-entries are written so they still mean something once the links in them stop
-resolving, because in ten years most of them will have.
+Everything I have built and worked through, one file per thing. I keep it so
+I can find my way back to any of it later.
 
 <!-- index starts -->
 
