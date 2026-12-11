@@ -1,11 +1,11 @@
-# til
+# atlas
 
-Things I learned and wanted to keep. One file each, short, written when I hit
-them rather than tidied up later. Mostly Python, git, and whatever the
-toolchain threw at me that day.
+A map of what I have built and worked through. One file per thing, with the
+story attached: what it was, when, why I bothered, and what I took from it.
 
-Nothing here is a tutorial. If something is wrong, it is wrong because I was
-wrong at the time, and a pull request fixing it is welcome.
+This is for me, later. It is not a portfolio and it is not a tutorial. The
+entries are written so they still mean something once the links in them stop
+resolving, because in ten years most of them will have.
 
 <!-- index starts -->
 
