@@ -45,17 +45,3 @@ resolving, because in ten years most of them will have.
 - [Smart_Rockets](projects/smart-rockets.md) — project
 
 <!-- index ends -->
-
-## Adding one
-
-```
-make new k=project n="A weekend with sqlite"
-```
-
-That creates `projects/a-weekend-with-sqlite.md` from
-`templates/milestone.md` with this
-month's date already in it, opens it in `$EDITOR`, and rewrites the timeline
-above when you close it. Kinds are `project`, `course` and `note`.
-
-`make check` fails if the timeline has drifted from the files. Nothing runs
-it but you: there is no CI here, on purpose.
