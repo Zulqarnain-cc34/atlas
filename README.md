@@ -12,13 +12,13 @@ resolving, because in ten years most of them will have.
 
 ## 2026
 
-- [Python from Beginner to Advanced](courses/python-course.md) — course
 - [atlas](projects/atlas.md) — project
+- [Python from Beginner to Advanced](courses/python-course.md) — course
 - [reflex-rockets](projects/reflex-rockets.md) — project
 - [NoterPiper](projects/noterpiper.md) — project
 - [Mazes](projects/mazes.md) — project
-- [Quadtree](projects/quadtree.md) — project
 - [chess](projects/chess.md) — project
+- [Quadtree](projects/quadtree.md) — project
 
 ## 2025
 
@@ -39,10 +39,10 @@ resolving, because in ten years most of them will have.
 ## 2022
 
 - [Flocking](projects/flocking.md) — project
+- [julia](projects/julia.md) — project
 - [LetsChat](projects/letschat.md) — project
 - [Neural-Network-From-Scratch](projects/neural-network-from-scratch.md) — project
 - [Smart_Rockets](projects/smart-rockets.md) — project
-- [julia](projects/julia.md) — project
 
 <!-- index ends -->
 

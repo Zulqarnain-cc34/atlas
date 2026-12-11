@@ -38,7 +38,8 @@ images/       committed screenshots, referenced by relative path
   (`scripts/`, `templates/`, `docs/`, `images/`) contributes nothing to the
   timeline. `notes/` and `images/` get created when something needs them.
 - **One file per thing**, named after the thing, not after the day. No date
-  folders, no nesting, no topic folders.
+  folders, no nesting, no topic folders. The generator refuses a file nested
+  inside a kind folder rather than skipping it quietly.
 - **Every file in those three folders needs a `# ` heading and a `**When:**`
   line**, `YYYY` or `YYYY-MM`. The generator fails loudly and names the file
   if either is missing, because a milestone with no date has no place on a
