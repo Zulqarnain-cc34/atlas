@@ -12,6 +12,12 @@ resolving, because in ten years most of them will have.
 ## 2026
 
 - [Python from Beginner to Advanced](courses/python-course.md) — course
+- [atlas](projects/atlas.md) — project
+- [reflex-rockets](projects/reflex-rockets.md) — project
+- [NoterPiper](projects/noterpiper.md) — project
+- [Mazes](projects/mazes.md) — project
+- [Quadtree](projects/quadtree.md) — project
+- [chess](projects/chess.md) — project
 
 <!-- index ends -->
 
