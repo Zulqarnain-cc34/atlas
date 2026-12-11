@@ -48,6 +48,11 @@ images/       committed screenshots, referenced by relative path
   `scripts/index.py` for why it is not read from git.
 - **Never hotlink an image.** No `<img src="http...">`. Commit the file.
 
+## Sessions
+
+`HANDOFF.md` holds where the last session left off. Read it at the start and
+rewrite it at the end. It is not content and the generator ignores it.
+
 ## The timeline
 
 `README.md` holds it between `<!-- index starts -->` and
