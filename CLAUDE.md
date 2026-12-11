@@ -26,6 +26,10 @@ claim misleads me, later, and I can fix it in the file.
   hyphenated: `git/`, `python/`, `github-actions/`. No date folders, no
   nesting, no `docs/`. You look things up by topic, never by month.
 - **One entry per file**, named after the thing learned, not after the day.
+- **`courses/` is not a topic folder.** It holds one file per course worked
+  through, which is a thing done over months rather than a fact learned in a
+  minute. Courses are listed separately in the index and are not counted as
+  entries. Add one by hand; `make new` is for entries.
 - **An entry starts with a single `# ` heading** and nothing above it. That
   heading is its title in the index, so it has to read on its own, away from
   the folder it sits in.
