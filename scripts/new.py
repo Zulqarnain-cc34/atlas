@@ -11,7 +11,13 @@ import re
 import sys
 from pathlib import Path
 
-from index import KINDS
+# Python does not always put a script's own directory on sys.path: `-I` and
+# PYTHONSAFEPATH=1 both remove it, and the safe-path default has been proposed
+# more than once. Add it explicitly so this import keeps working whatever a
+# future interpreter decides.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from index import KINDS  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 FOLDERS = {label: folder for folder, label in KINDS.items()}
@@ -47,7 +53,7 @@ def main(args):
     template = (ROOT / "templates" / "milestone.md").read_text()
     this_month = datetime.date.today().strftime("%Y-%m")
     path.parent.mkdir(exist_ok=True)
-    path.write_text(template.replace("TITLE", title).replace("WHEN", this_month))
+    path.write_text(template.replace("WHEN", this_month).replace("TITLE", title))
     print(path)
 
 

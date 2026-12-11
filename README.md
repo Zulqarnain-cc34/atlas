@@ -1,7 +1,8 @@
 # atlas
 
-A map of what I have built and worked through. One file per thing, with the
-story attached: what it was, when, why I bothered, and what I took from it.
+A map of what I have built and worked through. One file per thing: what it
+was, when, and whatever I had to say about it. Some carry the whole story and
+some are a line, which is a finished state and not a gap.
 
 This is for me, later. It is not a portfolio and it is not a tutorial. The
 entries are written so they still mean something once the links in them stop
@@ -48,10 +49,11 @@ resolving, because in ten years most of them will have.
 ## Adding one
 
 ```
-make new k=project n="Atlas"
+make new k=project n="A weekend with sqlite"
 ```
 
-That creates `projects/atlas.md` from `templates/milestone.md` with this
+That creates `projects/a-weekend-with-sqlite.md` from
+`templates/milestone.md` with this
 month's date already in it, opens it in `$EDITOR`, and rewrites the timeline
 above when you close it. Kinds are `project`, `course` and `note`.
 

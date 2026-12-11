@@ -2,7 +2,6 @@
 
 - **When:** 2022-08
 
-The Julia set drawn in p5.js, made to look like something rather than to
-prove anything.
+An artistic display of the Julia set, in p5.js.
 
 - Source: https://github.com/Zulqarnain-cc34/julia

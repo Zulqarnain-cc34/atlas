@@ -9,10 +9,10 @@ It took three attempts to work out what it was for. It started as a "today I
 learned" repo with ten entries about things like ruff formatting Python
 inside Markdown fences, and `python -I` dropping the script's own directory
 from `sys.path`. Those got deleted: facts are not a journey, and they were
-not mine. Then python-course went in as a project page, which was wrong too,
-because a course is something you go through rather than something you
-produce. What survived was the milestone, a thing done with a date and a
-story attached.
+not mine. Then python-course was nearly filed as a project, which would have
+been wrong too, because a course is something you go through rather than
+something you produce; it went in as a course instead. What survived was the
+milestone, a thing done with a date and a story attached.
 
 The constraint that shaped everything else was wanting it to still work in
 twenty years without maintenance. That ruled out a published site, hotlinked

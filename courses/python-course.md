@@ -14,6 +14,5 @@ follow along, because the examples run in the browser.
 
 ## Where I am
 
-Stage 1, beginner, is done: eleven lessons from printing and variables
-through to sets. Stage 2, intermediate, has opened with scope and modules.
+Stage 1, beginner, is done: twelve lessons, setup through sets. Stage 2, intermediate, has opened with scope and modules.
 Stage 3, advanced, is unwritten.
