@@ -35,7 +35,7 @@ images/       committed screenshots, referenced by relative path
 ```
 
 - **Those three folders are the only content.** Anything else at the root
-  (`scripts/`, `templates/`, `docs/`, `images/`) contributes nothing to the
+  (`scripts/`, `templates/`, `images/`) contributes nothing to the
   timeline. `notes/` and `images/` get created when something needs them.
 - **One file per thing**, named after the thing, not after the day. No date
   folders, no nesting, no topic folders. The generator refuses a file nested
@@ -43,13 +43,10 @@ images/       committed screenshots, referenced by relative path
 - **Every file in those three folders needs a `# ` heading and a `**When:**`
   line**, `YYYY` or `YYYY-MM`. The generator fails loudly and names the file
   if either is missing, because a milestone with no date has no place on a
-  timeline. Nothing else needs either: not `README.md`, not this file, not
-  anything under `docs/`.
+  timeline. Nothing else needs either: not `README.md`, and not this file.
 - **No front matter.** The date is prose, deliberately: see the docstring in
   `scripts/index.py` for why it is not read from git.
 - **Never hotlink an image.** No `<img src="http...">`. Commit the file.
-- `docs/superpowers/` holds design records, not content. The generator never
-  scans it, like everything else outside the three kind folders.
 
 ## The timeline
 
